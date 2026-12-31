@@ -1,5 +1,15 @@
 {
   "open": null,
   "offerHold": null,
-  "leases": []
+  "leases": [
+    {
+      "sessionId": "s-mybaillv-4aimgr",
+      "kind": "sync",
+      "ownerGithubId": 320158033,
+      "ownerLogin": "dror-gt",
+      "workingBranch": "tegria/osng-20261231t080745z-chgtqu",
+      "preSessionCommit": "1452a8bfb5d3bc4d7520eb41e04128824f32529b",
+      "renewedAt": "2026-12-31T08:16:44.236Z"
+    }
+  ]
 }
