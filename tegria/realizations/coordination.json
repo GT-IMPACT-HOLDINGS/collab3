@@ -1,37 +1,5 @@
 {
-  "open": {
-    "id": "r-mybanc6r",
-    "volumeRoot": "ac4ca68a-7aaf-4960-ae3b-bff5d5e44231.osn",
-    "status": "building",
-    "realizedCommit": "5cea4ec4d2274e6281339e5fea08be1835abdade",
-    "initiatingOwnerId": 211533908,
-    "initiatingLogin": "ROIE0815",
-    "heartbeatAt": "2026-12-31T08:35:31.531Z",
-    "runId": null,
-    "label": "r-mybanc6r",
-    "tag": null,
-    "requiredOwners": [
-      320158033
-    ],
-    "requiredEvidence": [
-      {
-        "osnId": "ac4ca68a-7aaf-4960-ae3b-bff5d5e44231.osn",
-        "evidenceId": "ev.direct.screen_shot.1",
-        "ownerGithubId": 320158033
-      }
-    ],
-    "copyStatus": "none"
-  },
+  "open": null,
   "offerHold": null,
-  "leases": [
-    {
-      "sessionId": "s-mybav9dl-xdharb",
-      "kind": "edit",
-      "ownerGithubId": 211533908,
-      "ownerLogin": "ROIE0815",
-      "workingBranch": "tegria/osng-20261231t080513z-spq1bx",
-      "preSessionCommit": "5cea4ec4d2274e6281339e5fea08be1835abdade",
-      "renewedAt": "2026-12-31T08:35:00.954Z"
-    }
-  ]
+  "leases": []
 }
