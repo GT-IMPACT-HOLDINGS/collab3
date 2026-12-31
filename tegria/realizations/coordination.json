@@ -1,5 +1,10 @@
 {
   "open": null,
-  "offerHold": null,
+  "offerHold": {
+    "sessionId": "s-myban4st-6ysrtf",
+    "ownerGithubId": 211533908,
+    "ownerLogin": "ROIE0815",
+    "renewedAt": "2026-12-31T08:20:14.254Z"
+  },
   "leases": []
 }
