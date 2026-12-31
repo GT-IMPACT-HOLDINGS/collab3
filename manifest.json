@@ -2,6 +2,16 @@
   "manifest_version": 2,
   "id": "collab3",
   "title": "collab3",
-  "root_osn_id": "",
-  "osns": []
+  "root_osn_id": "ac4ca68a-7aaf-4960-ae3b-bff5d5e44231.osn",
+  "osns": [
+    {
+      "id": "ac4ca68a-7aaf-4960-ae3b-bff5d5e44231.osn",
+      "path": "ac4ca68a-7aaf-4960-ae3b-bff5d5e44231.osn.yaml",
+      "graph": {
+        "parent_osn_ids": [],
+        "child_osn_ids": [],
+        "standard_ancestor_osn_ids": []
+      }
+    }
+  ]
 }

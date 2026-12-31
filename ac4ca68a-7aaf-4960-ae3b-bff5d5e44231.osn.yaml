@@ -1,0 +1,18 @@
+id: ac4ca68a-7aaf-4960-ae3b-bff5d5e44231.osn
+title: Tegria.ai Single-Page HTML Portal
+owner: dror-gt
+output_spec: "A single HTML page portal presenting Tegria.ai brand, service, and offering in a cohesive, responsive, accessible interface.\_"
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The delivered page displaying the Tegria.ai portal with brand name, navigation or content
+      sections, and visual styling visible in the browser viewport.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: ac4ca68a-7aaf-4960-ae3b-bff5d5e44231.osn
+owner_github_id: 320158033
