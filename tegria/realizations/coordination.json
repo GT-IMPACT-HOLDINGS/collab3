@@ -1,10 +1,27 @@
 {
-  "open": null,
-  "offerHold": {
-    "sessionId": "s-myban4st-6ysrtf",
-    "ownerGithubId": 211533908,
-    "ownerLogin": "ROIE0815",
-    "renewedAt": "2026-12-31T08:20:14.254Z"
+  "open": {
+    "id": "r-mybanc6r",
+    "volumeRoot": "ac4ca68a-7aaf-4960-ae3b-bff5d5e44231.osn",
+    "status": "building",
+    "realizedCommit": "",
+    "initiatingOwnerId": 211533908,
+    "initiatingLogin": "ROIE0815",
+    "heartbeatAt": "2026-12-31T08:20:23.831Z",
+    "runId": null,
+    "label": "r-mybanc6r",
+    "tag": null,
+    "requiredOwners": [
+      320158033
+    ],
+    "requiredEvidence": [
+      {
+        "osnId": "ac4ca68a-7aaf-4960-ae3b-bff5d5e44231.osn",
+        "evidenceId": "ev.direct.screen_shot.1",
+        "ownerGithubId": 320158033
+      }
+    ],
+    "copyStatus": "none"
   },
+  "offerHold": null,
   "leases": []
 }
