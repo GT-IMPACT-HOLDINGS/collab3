@@ -23,5 +23,15 @@
     "copyStatus": "none"
   },
   "offerHold": null,
-  "leases": []
+  "leases": [
+    {
+      "sessionId": "s-mybav9dl-xdharb",
+      "kind": "edit",
+      "ownerGithubId": 211533908,
+      "ownerLogin": "ROIE0815",
+      "workingBranch": "tegria/osng-20261231t080513z-spq1bx",
+      "preSessionCommit": "5cea4ec4d2274e6281339e5fea08be1835abdade",
+      "renewedAt": "2026-12-31T08:26:34.059Z"
+    }
+  ]
 }
